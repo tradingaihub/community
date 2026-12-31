@@ -13,7 +13,7 @@ Comments on the [TradingAIHub blog](https://tradingaihub.com/blog/) live here to
 | **Ideas & Requests** | Tools we should list, features for the site, the API or the MCP server. |
 | **Q&A** | Questions with an answer you can mark as accepted. |
 
-Found a listing that is wrong or out of date? Open an issue in [tradingaihub/tradingaihub](https://github.com/tradingaihub/tradingaihub/issues) or email hello@tradingaihub.com. To submit a tool, use [tradingaihub.com/submit](https://tradingaihub.com/submit/).
+Found a listing that is wrong or out of date? Open an issue in [tradingaihub/awesome-finance-ai-tools](https://github.com/tradingaihub/awesome-finance-ai-tools/issues) or email hello@tradingaihub.com. To submit a tool, use [tradingaihub.com/submit](https://tradingaihub.com/submit/).
 
 ## Ground rules
 
